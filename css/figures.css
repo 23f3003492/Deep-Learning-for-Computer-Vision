@@ -1,0 +1,10 @@
+
+.web-figure-image{background:#fff!important}
+.web-figure.failed{display:none!important;border:0!important;background:transparent!important;box-shadow:none!important;padding:0!important}
+.web-figure.failed .web-figure-image{display:none!important}
+.web-figure.failed figcaption strong,.web-figure.failed figcaption p{display:none!important}
+.web-figure.failed .image-unavailable{margin:0;font-size:11px;padding:6px 8px}
+.web-figure.failed figcaption{padding:8px 11px}
+.visual-unit1 .visual-asset{background:#fff!important;max-height:none!important;object-fit:contain}
+.note-figure.visual-unit1{break-inside:avoid-page}
+@media print{.web-figure,.visual-unit1{break-inside:avoid-page}.web-figure.failed{display:none!important}.web-figure-image{height:auto!important;min-height:0!important}.web-figure img{max-height:220px;height:auto}}

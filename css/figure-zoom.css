@@ -1,0 +1,9 @@
+
+.visual-unit1 .visual-asset,.web-figure img{cursor:zoom-in}
+.atlas-figure-zoom{position:fixed;z-index:99999;inset:0;background:rgba(18,29,41,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;box-sizing:border-box}
+.atlas-zoom-bar{width:min(96vw,1250px);display:flex;align-items:center;justify-content:space-between;color:#f6f7f9;font:600 14px Arial,sans-serif;gap:12px;margin-bottom:10px}
+.atlas-zoom-close{padding:9px 14px;border:1px solid #e2e8f0;border-radius:6px;background:#fff;color:#28394a;font-weight:700;cursor:pointer}
+.atlas-zoom-scroll{width:min(96vw,1250px);max-height:83vh;overflow:auto;background:#fff;border-radius:8px;padding:14px;box-sizing:border-box;box-shadow:0 14px 45px rgba(0,0,0,.28);-webkit-overflow-scrolling:touch}
+.atlas-zoom-scroll img{display:block;width:min(100%,1170px);max-width:none;height:auto;max-height:none;margin:auto;background:#fff;object-fit:contain}
+@media(max-width:690px){.atlas-zoom-scroll img{width:900px;max-width:none;margin:0}.atlas-zoom-scroll{max-height:78vh}.atlas-figure-zoom{padding:8px}}
+@media print{.atlas-figure-zoom{display:none!important}}
